@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Deepesh.
+# Hey 🙋🏻, I'm Deepesh.
 
 **Software Development · Machine Learning · Full-Stack Engineering**
 
