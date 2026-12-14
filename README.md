@@ -14,7 +14,7 @@
 
 ## About Me
 
-- 🧑🏻‍💻 I'm Deepesh, a Machine Learning Enthusiast and passionate about Artificial Intelligence.
+- 🧑🏻‍💻 I'm a Machine Learning Enthusiast and passionate about Artificial Intelligence.
 - 🛠️ Currently working on Noir and ArticleX.
 - ⚙️ I enjoy transforming ideas into real-world applications.
 - 🎨 Passionate about the minimal UI/UX and seamless user experiences.
