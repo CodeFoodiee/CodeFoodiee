@@ -2,7 +2,7 @@
 
 # Hey 🙋🏻, I'm Deepesh.
 
-**Software Development · Machine Learning · Full-Stack Engineering**
+**Aspiring Machine Learning Engineer**
 
 *Building things where intelligence meets design.*
 
@@ -16,10 +16,9 @@
 
 - 🧑🏻‍💻 I'm a Machine Learning Enthusiast and passionate about Artificial Intelligence.
 - 🛠️ Currently working on Noir and ArticleX.
-- ⚙️ I enjoy transforming ideas into real-world applications.
-- 🎨 Passionate about the minimal UI/UX and seamless user experiences.
+- 🎯 I'm learning to explore data with pandas and NumPy, train models with scikit-learn, and evaluate them on unseen data.
+- 🎬 I'm especially interested in how recommendation systems suggest movies or articles when they know very little about a new user.
 - 🧠 Currently expanding my knowledge of AI, database systems and recommendation algorithms.
-- ☁️ Exploring cloud computing, DevOps and CI/CD automations.
 
 *Great software is where intelligence, performance and design meet.*
 
@@ -37,14 +36,6 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-
-**Full-stack development**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
 **Tools & deployment**
 
